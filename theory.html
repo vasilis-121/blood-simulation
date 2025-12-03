@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blood Transfusion Simulator — Θεωρία</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Θεωρία Ομάδων Αίματος</h1>
+        <nav>
+            <a href="index.html">Αρχική</a>
+            <a href="simulation.html">Προσομοίωση</a>
+            <a href="theory.html" class="active">Θεωρία</a>
+            <a href="exercises.html">Ασκήσεις</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="page-container">
+            <h2>Ομάδες Αίματος ABO</h2>
+            <ul>
+                <li><strong>A:</strong> Αντιγόνο A, Αντισώματα B</li>
+                <li><strong>B:</strong> Αντιγόνο B, Αντισώματα A</li>
+                <li><strong>AB:</strong> Αντιγόνα A & B, κανένα αντίσωμα</li>
+                <li><strong>O:</strong> Κανένα αντιγόνο, αντισώματα A & B</li>
+            </ul>
+
+            <h2>Rh Παράγοντας</h2>
+            <ul>
+                <li>Rh+: μπορεί να δεχτεί Rh+ και Rh-</li>
+                <li>Rh-: μπορεί να δεχτεί μόνο Rh-</li>
+            </ul>
+
+            <h2>Συμβατότητα Μεταγγίσεων</h2>
+            <ul>
+                <li>O-: καθολικός δότης</li>
+                <li>AB+: καθολικός δέκτης</li>
+                <li>Μη συμβατές μεταγγίσεις προκαλούν αιμόλυση</li>
+            </ul>
+
+            <h2>Οπτική Αναπαράσταση</h2>
+            <div style="display:flex; gap:20px; justify-content:center; margin-top:20px;">
+                <div style="background:#f44336; color:white; padding:12px; border-radius:8px;">A</div>
+                <div style="background:#2196f3; color:white; padding:12px; border-radius:8px;">B</div>
+                <div style="background:#4caf50; color:white; padding:12px; border-radius:8px;">AB</div>
+                <div style="background:#9e9e9e; color:white; padding:12px; border-radius:8px;">O</div>
+            </div>
+
+            <h2>Παράδειγμα Μεταγγίσεων</h2>
+            <ul>
+                <li>Δότης A+ → Αποδέκτης A+ (Συμβατό)</li>
+                <li>Δότης O- → Αποδέκτης AB+ (Συμβατό)</li>
+                <li>Δότης B+ → Αποδέκτης A+ (Μη Συμβατό)</li>
+                <li>Δότης AB- → Αποδέκτης B- (Μη Συμβατό)</li>
+            </ul>
+        </div>
+    </main>
+</body>
+
+</html>

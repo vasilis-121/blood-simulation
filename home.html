@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Προσομοιωτής Μετάγγισης - Αρχική</title>
+    <!-- Κύριο CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <h1>Προσομοιωτής Μετάγγισης</h1>
+        <nav>
+            <a href="index.html" class="active">Αρχική</a>
+            <a href="simulation.html">Προσομοίωση</a>>
+            <a href="exercises.html">Ασκήσεις</a>
+            <a href="theory.html">Θεωρία</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Καλώς ήρθατε!</h1>
+        <p class="lead">
+            Μάθετε για τις ομάδες αίματος (ABO, Rh), δοκιμάστε προσομοιώσεις και λύστε σενάρια ασθενών —
+            σχεδιασμένο για σχολικά μαθήματα.
+        </p>
+
+        <div class="hero-ctas">
+            <button onclick="location.href='simulation.html'" class="btn primary">Ξεκινήστε Προσομοίωση</button>
+            <button onclick="location.href='scenarios.html'" class="btn secondary">Δοκιμάστε Σενάρια</button>
+        </div>
+
+        <!-- Κάρτες -->
+        <div class="page-container">
+            <article class=" card">
+                <h3>Διαδραστική Προσομοίωση</h3>
+                <p>Επιλογή δότη / αποδέκτη, έλεγχος συμβατότητας ABO & Rh και εξήγηση αιτιών μη-συμβατότητας.</p>
+            </article>
+            <article class="card">
+                <h3>Σενάρια Ασθενών</h3>
+                <p>Υποθετικά περιστατικά με βαθμολόγηση για μάθηση.</p>
+            </article>
+
+            <article class="card">
+                <h3>Θεωρία & Οδηγίες</h3>
+                <p>Σύντομες, σχολικές εξηγήσεις — ιδανικό για Α' Λυκείου.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer style="text-align:center; padding:20px; color:var(--soft);">
+        &copy; 2025 Προσομοιωτής Μετάγγισης | Όλα τα δικαιώματα διατηρούνται
+    </footer>
+
+    <!-- JS Scripts (αν χρειάζεται) -->
+    <script src="simulation.js"></script>
+    <script src="exercises.js"></script>
+
+</body>
+
+</html>

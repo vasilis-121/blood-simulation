@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blood Transfusion Simulator — Ασκήσεις</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Ασκήσεις Μετάγγισης Αίματος</h1>
+        <nav>
+            <a href="index.html">Αρχική</a>
+            <a href="simulation.html">Προσομοίωση</a>
+            <a href="theory.html">Θεωρία</a>
+            <a href="exercises.html" class="active">Ασκήσεις</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Άσκηση 1</h2>
+            <p>Δότης: A+, Αποδέκτης: AB+</p>
+            <label>Η μετάγγιση είναι:</label>
+            <select class=" exercise-select" data-answer="ok">
+                <option value="">Επίλεξε...</option>
+                <option value="ok">Συμβατή</option>
+                <option value="bad">Μη συμβατή</option>
+            </select>
+        </div>
+
+        <div class="card">
+            <h2>Άσκηση 2</h2>
+            <p>Δότης: B-, Αποδέκτης: A+</p>
+            <label>Η μετάγγιση είναι:</label>
+            <select class="exercise-select" data-answer="bad">
+                <option value="">Επίλεξε...</option>
+                <option value="ok">Συμβατή</option>
+                <option value="bad">Μη συμβατή</option>
+            </select>
+        </div>
+
+        <div class="card">
+            <h2>Άσκηση 3</h2>
+            <p>Δότης: O-, Αποδέκτης: B-</p>
+            <label>Η μετάγγιση είναι:</label>
+            <select class="exercise-select" data-answer="ok">
+                <option value="">Επίλεξε...</option>
+                <option value="ok">Συμβατή</option>
+                <option value="bad">Μη συμβατή</option>
+            </select>
+        </div>
+
+        <button class="btn primary" id="checkExercises">Έλεγξε Απαντήσεις</button>
+        <div id="exerciseResult" class="result"></div>
+    </main>
+
+    <script src="exercises.js"></script>
+</body>
+
+</html>

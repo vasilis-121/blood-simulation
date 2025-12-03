@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="el">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Προσομοίωση Μετάγγισης Αίματος</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Προσομοίωση Μετάγγισης Αίματος</h1>
+        <nav>
+            <a href="index.html">Αρχική</a>
+            <a href="simulation.html" class="active">Προσομοίωση</a>
+            <a href="theory.html">Θεωρία</a>
+            <a href="exercises.html">Ασκήσεις</a>
+        </nav>
+    </header>
+
+    <div class="page-container">
+
+        <div class="card">
+            <h2>Επιλογή Δότη & Αποδέκτη</h2>
+
+            <h3>Δότης</h3>
+            <div class="select-group donor-group">
+                <button class="blood-btn" data-type="donor" data-group="A+">A+</button>
+                <button class="blood-btn" data-type="donor" data-group="A-">A-</button>
+                <button class="blood-btn" data-type="donor" data-group="B+">B+</button>
+                <button class="blood-btn" data-type="donor" data-group="B-">B-</button>
+                <button class="blood-btn" data-type="donor" data-group="AB+">AB+</button>
+                <button class="blood-btn" data-type="donor" data-group="AB-">AB-</button>
+                <button class="blood-btn" data-type="donor" data-group="O+">O+</button>
+                <button class="blood-btn" data-type="donor" data-group="O-">O-</button>
+            </div>
+
+            <h3>Αποδέκτης</h3>
+            <div class="select-group recipient-group">
+                <button class="blood-btn" data-type="recipient" data-group="A+">A+</button>
+                <button class="blood-btn" data-type="recipient" data-group="A-">A-</button>
+                <button class="blood-btn" data-type="recipient" data-group="B+">B+</button>
+                <button class="blood-btn" data-type="recipient" data-group="B-">B-</button>
+                <button class="blood-btn" data-type="recipient" data-group="AB+">AB+</button>
+                <button class="blood-btn" data-type="recipient" data-group="AB-">AB-</button>
+                <button class="blood-btn" data-type="recipient" data-group="O+">O+</button>
+                <button class="blood-btn" data-type="recipient" data-group="O-">O-</button>
+            </div>
+
+            <button id="checkBtn" class="btn-check" style="margin-top:15px;background:var(--accent);color:white;">
+                Έλεγχος Συμβατότητας
+            </button>
+
+            <div id="result" class="result"></div>
+            <div class="score">Βαθμολογία: <span id="score">0</span></div>
+        </div>
+
+
+        <div class="card">
+            <h2>Ροή Αίματος</h2>
+
+            <div style="display:flex;justify-content:center;align-items:center;gap:20px;margin-bottom:10px;">
+                <div class="avatar donor" id="donorAvatar">D</div>
+
+                <div class="tube">
+                    <div class="blood-fill" id="bloodFill"></div>
+                </div>
+
+                <div class="avatar recipient" id="recAvatar">R</div>
+            </div>
+
+            <div class="antibodies-container" id="antibodyArea"></div>
+
+        </div>
+
+    </div>
+
+    </div>
+
+    <script src="simulation.js"></script>
+
+</body>
+
+</html>
